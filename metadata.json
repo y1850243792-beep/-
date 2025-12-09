@@ -1,0 +1,7 @@
+{
+  "name": "VocalMaster AI (声乐大师)",
+  "description": "Systematic vocal training application with AI-powered feedback for beginners.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
